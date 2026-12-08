@@ -1,0 +1,18 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+*.log
+
+# Runtime DB & uploaded files
+backend/data/
+backend/uploads/
+backend/target/
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+backend/.env
